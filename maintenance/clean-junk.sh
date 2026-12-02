@@ -40,6 +40,7 @@ rm "$HOME/.cache/vim/swap/"*
 
 rm -r "$HOME/.copilot/"
 rm -r "$HOME/thunderbird/"
+rm -r "$HOME/Documents/"
 rm -r "$HOME/Downloads/"
 rm -r "$HOME/viber/PTT/"
 

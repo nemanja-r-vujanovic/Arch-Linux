@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# System installed (date):
+stat "/" | grep -i "birth" > "$HOME/sync/apps/upgrade/birth.txt"
+
 # Viber:
 # mv "viber.AppImage" "$HOME/sync/apps/installed/"
 # cd "$HOME/sync/apps/installed/"
@@ -225,9 +228,6 @@ NOTES
 ...
 ### END /etc/grub.d/31_efi_bootnext ###
 NOTES
-
-# System installed (date):
-# stat "/" | grep -i "birth"
 
 # Remove programs from Open With:
 # featherpad "$HOME/.config/mimeapps.list"

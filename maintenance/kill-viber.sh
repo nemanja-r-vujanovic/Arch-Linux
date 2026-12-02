@@ -1,5 +1,5 @@
 #!/bin/bash
 
 pkill \
---signal "SIGKILL" \
---ignore-case "viber"
+--ignore-case "viber" \
+--signal "SIGKILL"

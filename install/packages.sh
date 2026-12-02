@@ -1,20 +1,12 @@
 #!/bin/bash
 
-pacman -S -y --needed --noconfirm reflector
-reflector --ipv4 \
---country "Serbia,Bosnia,Croatia,Bulgaria,Romania" \
---protocol "https" \
---sort "rate" \
---latest 10 \
---save "/etc/pacman.d/mirrorlist"
-
 sed -i \
 "/^#\[multilib\]$/,/^#Include = \/etc\/pacman.d\/mirrorlist$/s/^#//" \
 "/etc/pacman.conf"
 pacman -S -y -y                               # Refresh package databases
 
 pacman -S --needed --noconfirm \
-base linux linux-firmware sudo reflector \
+base linux linux-firmware sudo \
 networkmanager network-manager-applet \
 bluez bluez-utils blueman \
 ufw firejail chrony rsync pacman-contrib \
@@ -27,7 +19,7 @@ lightdm lightdm-gtk-greeter \
 xorg-xrandr autorandr redshift xclip \
 zip unzip 7zip unrar tar tree \
 chromium thunderbird libreoffice okular \
-htop scrot flameshot parcellite bleachbit vim featherpad pfetch gnome-calculator \
+htop scrot flameshot parcellite bleachbit vim featherpad pfetch-rs gnome-calculator \
 gvfs gvfs-mtp \
 pcmanfm lximage-qt xarchiver lxqt-admin alacritty \
 libcups cups system-config-printer which \
