@@ -154,8 +154,7 @@ NOTES
 # nodejs npm                                         # Web and mobile apps
 # sqlitebrowser                                      # SQLite browser
 # audacity                                           # Audio editor
-# wine wine-mono                                     # Wine emulator
-# lutris                                             # Lutris emulator
+# wine wine-mono lutris                              # Lutris emulator
 # persepolis                                         # Download manager
 # qbittorrent                                        # Torrent client
 # gimp                                               # Adobe Photoshop alternative
