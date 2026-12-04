@@ -1,6 +1,7 @@
 # My setup: Arch Linux | i3wm + Vim
 
 *The perfect setup doesn't exi-*
+![](screen.png)
 
 ## 1. Download
 ```bash
