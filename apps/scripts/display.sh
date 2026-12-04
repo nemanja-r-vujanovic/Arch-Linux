@@ -4,17 +4,24 @@
 # cd "/sys/class/backlight/amdgpu_bl1/"
 # echo "0" | sudo tee "brightness" > "/dev/null"
 
-screen=$(xrandr | \
+monitor=$(xrandr | \
 	grep -i -w "connected" | \
-	awk '{print $1}' \
+	awk '{print $1}' | \
+	head -n 1 \
+)
+
+resolution=$(xrandr | \
+	grep "*" | \
+	awk '{print $1}' | \
+	head -n 1 \
 )
 
 xrandr \
---output "$screen" \
---mode "1920x1080"
+--output "$monitor" \
+--mode "$resolution"
 
 xrandr \
---output "$screen" \
+--output "$monitor" \
 --brightness 0.15
 
 redshift \
