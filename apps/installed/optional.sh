@@ -364,6 +364,5 @@ NOTES
 # Useful commands:
 : <<'NOTES'
 grep -i -r -E "test" .                               # Recursively search file contents for "test" (case-insensitive)
-
 find . -iname "*test*" -print                        # Recursively search files and directories whose names contain "test" (case-insensitive)
 NOTES
