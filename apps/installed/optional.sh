@@ -234,7 +234,7 @@ NOTES
 # USB formating:
 # lsblk                                              # List disk partitions
 # sudo umount "/dev/sdx"*                            # Unmount drive
-# sudo wipefs --all "/dev/sdx"                       # sudo dd if="/dev/zero" of="/dev/sdy" status=progress
+# sudo wipefs -a "/dev/sdx"                          # sudo dd if="/dev/zero" of="/dev/sdy" status=progress
 # sudo cfdisk "/dev/sdx"                             # Create partition → dos → New → Enter → primary → Write → yes → Quit
 # sudo mkfs.ntfs -Q -L "Label" "/dev/sdxy"
 # sudo mkfs.ext4 -F -L "Label" "/dev/sdxy"
@@ -363,5 +363,7 @@ NOTES
 
 # Useful commands:
 : <<'NOTES'
-grep -i -r -E "test" .                               # Search all files for "test" (ignore case)
+grep -i -r -E "test" .                               # Recursively search file contents for "test" (case-insensitive)
+
+find . -iname "*test*" -print                        # Recursively search files and directories whose names contain "test" (case-insensitive)
 NOTES
