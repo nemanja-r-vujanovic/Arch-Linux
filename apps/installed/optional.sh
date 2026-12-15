@@ -155,6 +155,7 @@ NOTES
 # sqlitebrowser                                      # SQLite browser
 # audacity                                           # Audio editor
 # wine wine-mono lutris                              # Lutris emulator
+# mangohud lib32-mangohud                            # Performance overlay
 # persepolis                                         # Download manager
 # qbittorrent                                        # Torrent client
 # gimp                                               # Adobe Photoshop alternative
@@ -170,7 +171,7 @@ NOTES
 # perl-image-exiftool                                # PDF metadata
 # tesseract-data-eng                                 # Tesseract OCR engine
 # ...
-# Replaced with i3:
+# Replaced with i3wm:
 # lxqt                                               # Desktop environment
 # lxqt-session                                       # Session manager
 # openbox                                            # Window manager
