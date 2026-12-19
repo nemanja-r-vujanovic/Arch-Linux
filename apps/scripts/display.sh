@@ -24,6 +24,10 @@ xrandr \
 --output "$monitor" \
 --brightness 0.15
 
+xrandr \
+--output "$monitor" \
+--set "scaling mode" "Full"
+
 redshift \
 -m "randr" \
 -O 4000

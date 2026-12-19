@@ -113,11 +113,11 @@ NOTES
 # SMPlayer:
 # Options → Preferences → Advanced → MPlayer/mpv → Options: -loop → OK
 
-# Lutris settings:
+# Lutris preferences:
 # Automatically Update the Lutris runtime: Off
 # Keep your game library synced with Lutris.net: Off
 # Sources: All off
-# Runners: Wine (wine-ge-8-26) / GE-Proton (Latest) (default)
+# Runners: Wine (wine-ge-8-26)
 # Minimize client when a game is launched: On
 # Theme: Light
 
@@ -127,7 +127,8 @@ NOTES
 # Runner: Wine (Runs Windows Games)
 # Executable: path_to_exe
 # Prefix architecture: Auto (default)
-# Wine version: System (11.14)
+# Wine version: System (11.23)
+# Environment variables: Key → DXVK_HUD; Value → fps
 
 # Recover deleted files:
 # Perform from USB live system!
@@ -155,7 +156,6 @@ NOTES
 # sqlitebrowser                                      # SQLite browser
 # audacity                                           # Audio editor
 # wine wine-mono lutris                              # Lutris emulator
-# mangohud lib32-mangohud                            # Performance overlay
 # persepolis                                         # Download manager
 # qbittorrent                                        # Torrent client
 # gimp                                               # Adobe Photoshop alternative
@@ -163,18 +163,10 @@ NOTES
 # kolourpaint                                        # Microsoft Paint alternative
 # virtualbox virtualbox-host-dkms dkms linux-headers # VirtualBox
 # ...
-# papirus-icon-theme                                 # Icon theme
-# adwaita-icon-theme                                 # Icon theme
-# breeze                                             # Theme
 # pdftk                                              # PDF toolkit
 # poppler                                            # PDF render
 # perl-image-exiftool                                # PDF metadata
 # tesseract-data-eng                                 # Tesseract OCR engine
-# ...
-# Replaced with i3wm:
-# lxqt                                               # Desktop environment
-# lxqt-session                                       # Session manager
-# openbox                                            # Window manager
 
 # Import Chromium bookmarks:
 ## chrome://bookmarks/
@@ -333,9 +325,9 @@ NOTES
 # VirtualBox Settings → USB → Add new USB device filter + → Select USB → Select USB 3.0
 
 # Fix VirtualBox (only if needed):
-# sudo usermod -a -G vboxusers "$USER"
-# sudo modprobe -r kvm_amd
-# sudo modprobe -r kvm
+# sudo usermod -a -G "vboxusers" "$USER"
+# sudo modprobe -r "kvm_amd"
+# sudo modprobe -r "kvm"
 # systemctl "reboot"
 
 # Fix install (only if needed):
