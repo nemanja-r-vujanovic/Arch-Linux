@@ -28,7 +28,7 @@ if (listing.returncode == 0):
 			files.append(parts[4])
 
 	for file in files:
-		print(f"Processing: {file}...\n", flush=True)
+		print(f"\nProcessing: {file}...", flush=True)
 		source = os.path.expanduser("~/downloads/") + file
 
 		if (system(f"firejail --get=sandbox {shlex.quote(source)}")):
